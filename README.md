@@ -17,7 +17,14 @@ Computer Engineering student at **Pune Institute of Computer Technology** (CGPA 
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis,git,linux,postman&perline=8" alt="Backend and tools" />
 </p>
 
-**AI:** LLMs · RAG · Embeddings · Vector Search · AI Agents · MCP
+<p align="center">
+  <img src="https://img.shields.io/badge/LLMs-312E81?style=for-the-badge" alt="LLMs" />
+  <img src="https://img.shields.io/badge/RAG-312E81?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/Embeddings-312E81?style=for-the-badge" alt="Embeddings" />
+  <img src="https://img.shields.io/badge/Vector%20Search-312E81?style=for-the-badge" alt="Vector Search" />
+  <img src="https://img.shields.io/badge/AI%20Agents-312E81?style=for-the-badge" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/MCP-312E81?style=for-the-badge" alt="MCP" />
+</p>
 
 ## 📊 GitHub Activity
 
