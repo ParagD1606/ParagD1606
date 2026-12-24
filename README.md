@@ -2,7 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:2563EB&height=200&section=header&text=Parag%20Dharamkar&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Backend%20%7C%20Full-Stack&descAlignY=58&descSize=17" width="100%" alt="Parag Dharamkar" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=4x+Hackathon+Winner;5x+National-Level+Finalist;550%2B+LeetCode+Problems;Web+Developer+%40+The+Interview+Room" alt="Highlights" />
 
 </div>
 
