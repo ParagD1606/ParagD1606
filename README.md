@@ -9,9 +9,6 @@
 
 Computer Engineering student at **Pune Institute of Computer Technology** (CGPA 9.43/10). I build AI products and the backends behind them.
 
-- 💼 Web Developer at **The Interview Room**, a placement prep platform
-- 🧑‍💻 Tech Lead, **TechFiesta**
-- 🤸 Represented at national level in gymnastics
 
 ## 🛠️ Tech Stack
 
